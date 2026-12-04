@@ -1,0 +1,10 @@
+# Secrets. Commit .env.example (variable names only), never a real .env
+.env
+.env.*
+!.env.example
+
+# Downloaded data (trip CSVs, zips) stays out of git
+data/
+
+# macOS folder metadata
+.DS_Store
