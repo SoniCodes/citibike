@@ -1,7 +1,3 @@
-# Citi Bike: which stations run empty at rush hour?
-
-Two people learning SQL by answering one question with real data.
-
 ## The question
 
 Which Citi Bike stations run out of bikes during rush hour, for how long, and does weather change it?
